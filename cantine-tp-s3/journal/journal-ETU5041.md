@@ -14,13 +14,13 @@ Une ligne par tâche (ou par correction importante).
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
+| 18/12/2026 | T1 : route POST /reserver (sans règles) | 4607d80 |  | ataondry raha misy remarque  |
 | | | | | |
 | | | | | |
-| | | | | |
-
 ## Difficultés rencontrées
 
 (Un problème, la cause trouvée, la solution.)
+
 
 ## Apprentissages
 

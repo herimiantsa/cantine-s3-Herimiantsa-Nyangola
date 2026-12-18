@@ -13,8 +13,8 @@ Une ligne par demande.
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | 2026-12-18 | Claude | Explication des rôles A/B et des étapes du TP | Gardée : m'a servi à organiser le travail | Relu et comparé avec le tableau de répartition de l'énoncé | (aucun commit de code, à remplir avec le hash du commit « Projet de départ ») |
-| 2 | | | | | | |
+| 1 | 18/12/2026 | Claude | Explication des rôles A/B et des étapes du TP | Gardée : m'a servi à organiser le travail | Relu et comparé avec le tableau de répartition de l'énoncé |  |
+| 2 | 18/12/2026 | Claude | Génération des fonctions nécessaires pour T1 : la fonction `afficher` et la route `POST /reserver` (sans règles) | Modifiée : j'ai demandé une version simplifiée de `afficher` en retirant le paramètre `$saisie` | Test navigateur : nyangola | 4607d80
 
 ## Bilan personnel
 
