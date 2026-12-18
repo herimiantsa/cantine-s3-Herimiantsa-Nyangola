@@ -1,10 +1,10 @@
 <?php
-
 declare(strict_types=1);
 
 require __DIR__ . '/../vendor/autoload.php';
 
 use App\Database;
+use App\Validation;
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
 
@@ -48,7 +48,13 @@ Flight::route('POST /reserver', function () {
     $dateFin = trim($_POST['date_fin'] ?? '');
     $dateJour = trim($_POST['date_jour'] ?? '');
 
-  ///
+    // mi verif anleh regle hoe respecter , le fonction r1 dia manampoitra message d'erreur raha diso de null raha marina
+    $erreur = Validation::r1($client);
+    if ($erreur !== null) {
+        afficher($erreur, 'erreur', $dateJour);
+        return; 
+    }
+
 //insertion anleh ni inserena tao anaty formulaire
     $st = $pdo->prepare(
         "INSERT INTO reservations
