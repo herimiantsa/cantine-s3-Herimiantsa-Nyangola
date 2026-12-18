@@ -22,6 +22,41 @@ Flight::route('GET /', function () {
     ]);
 });
 
-// Vos routes sont à ajouter ici, avant Flight::start() (voir ENONCE.md).
+//fonction afficher (manampoi)
+function afficher(string $message, string $type, string $dateJour): void
+{
+    $pdo = Database::connexion();
 
+    Flight::render('accueil', [
+        'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
+        'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
+        'message' => $message,
+        'type' => $type,
+        'saisie' => [],
+        'dateJour' => $dateJour,
+    ]);
+}
+
+// Vos routes sont à ajouter ici, avant Flight::start() (voir ENONCE.md).
+Flight::route('POST /reserver', function () {
+    $pdo = Database::connexion();
+
+    $client = trim($_POST['client'] ?? '');
+    $menu = $_POST['menu'] ?? '';
+    $couverts = trim($_POST['couverts'] ?? '');
+    $dateDebut = trim($_POST['date_debut'] ?? '');
+    $dateFin = trim($_POST['date_fin'] ?? '');
+    $dateJour = trim($_POST['date_jour'] ?? '');
+
+  ///
+//insertion anleh ni inserena tao anaty formulaire
+    $st = $pdo->prepare(
+        "INSERT INTO reservations
+         (client, menu, couverts, date_debut, date_fin, montant, statut, date_reservation)
+         VALUES (?, ?, ?, ?, ?, 0, 'confirmee', ?)"
+    );
+    $st->execute([$client, $menu, (int) $couverts, $dateDebut, $dateFin, $dateJour]);
+//manampoitra mess aoa anaty page
+    afficher('Réservation enregistrée.', 'succes', $dateJour);
+});
 Flight::start();
