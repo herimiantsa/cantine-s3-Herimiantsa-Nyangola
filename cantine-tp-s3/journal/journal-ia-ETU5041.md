@@ -15,6 +15,7 @@ Une ligne par demande.
 |---|---|---|---|---|---|---|
 | 1 | 18/12/2026 | Claude | Explication des rôles A/B et des étapes du TP | Gardée : m'a servi à organiser le travail | Relu et comparé avec le tableau de répartition de l'énoncé |  |
 | 2 | 18/12/2026 | Claude | Génération des fonctions nécessaires pour T1 : la fonction `afficher` et la route `POST /reserver` (sans règles) | Modifiée : j'ai demandé une version simplifiée de `afficher` en retirant le paramètre `$saisie` | Test navigateur : nyangola | 4607d80
+| 3 | 18/12/2026 | Claude | Génération de la fonction de validation `Validation::r1` (nom du client) et explication de `mb_strlen` | Gardée : fonction simple, j'ai compris `mb_strlen` (compte les caractères, même accentués) | Tests N1-01, N1-02, N1-03 refusés avec message `R1 :`, nom `Rakoto` accepté | cc78142 |
 
 ## Bilan personnel
 

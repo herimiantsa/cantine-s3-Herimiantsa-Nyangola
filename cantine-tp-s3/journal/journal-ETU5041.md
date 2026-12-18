@@ -15,7 +15,7 @@ Une ligne par tâche (ou par correction importante).
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
 | 18/12/2026 | T1 : route POST /reserver (sans règles) | 4607d80 |  | ataondry raha misy remarque  |
-| | | | | |
+| 18/12/2026 | T2 : R1, vérification du nom | cc78142 | N1-01, N1-02, N1-03 | FENOHY |
 | | | | | |
 ## Difficultés rencontrées
 
@@ -23,5 +23,7 @@ Une ligne par tâche (ou par correction importante).
 
 
 ## Apprentissages
+
+Tadidy ilay mampiasa an'ilay mb_strlen 
 
 (Deux ou trois phrases : une notion maintenant comprise, une erreur à ne plus faire.)
