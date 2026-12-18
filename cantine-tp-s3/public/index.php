@@ -49,12 +49,18 @@ Flight::route('POST /reserver', function () {
     $dateJour = trim($_POST['date_jour'] ?? '');
 
     // mi verif anleh regle hoe respecter , le fonction r1 dia manampoitra message d'erreur raha diso de null raha marina
-    $erreur = Validation::r1($client,$couverts);
+       // R1 : renvoie un message d'erreur, ou null si tout est correct.
+       $erreur = Validation::r1($pdo, $client, $couverts, $menu);
     if ($erreur !== null) {
         afficher($erreur, 'erreur', $dateJour);
-        return; 
+    $debut = Validation::jour($dateDebut);
+    $fin = Validation::jour($dateFin);
+    $erreur = Validation::r2($debut, $fin);
+    if ($erreur !== null) {
+        afficher($erreur, 'erreur', $dateJour);
+        return;
     }
-
+    }
 //insertion anleh ni inserena tao anaty formulaire
     $st = $pdo->prepare(
         "INSERT INTO reservations
