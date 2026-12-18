@@ -49,7 +49,7 @@ Flight::route('POST /reserver', function () {
     $dateJour = trim($_POST['date_jour'] ?? '');
 
     // mi verif anleh regle hoe respecter , le fonction r1 dia manampoitra message d'erreur raha diso de null raha marina
-    $erreur = Validation::r1($client);
+    $erreur = Validation::r1($client,$couverts);
     if ($erreur !== null) {
         afficher($erreur, 'erreur', $dateJour);
         return; 

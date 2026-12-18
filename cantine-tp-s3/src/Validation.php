@@ -14,6 +14,16 @@ final class Validation
         if ($longueur < 1 || $longueur > 40) {
             return 'R1 : le nom du client doit compter de 1 à 40 caractères.';
         }
+  // Les couverts : d'abord, seulement des chiffres (1 à 3)
+        if (!preg_match('/^[0-9]{1,3}$/', $couverts)) {
+            return 'R1 : le nombre de couverts doit être un entier de 1 à 50.';
+        }
+
+        // Ensuite, entre 1 et 50
+        $nombre = (int) $couverts;
+        if ($nombre < 1 || $nombre > 50) {
+            return 'R1 : le nombre de couverts doit être un entier de 1 à 50.';
+        }
 
         return null; // rien à signaler
     }
