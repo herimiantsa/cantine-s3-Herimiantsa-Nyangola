@@ -4,10 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A |ANDRIAMANANTENA Nomena Herimiantsa | ETU5041 |ETU005041 |
+| Étudiant B |RANDRIANANTOANDRO Ny Angola Frankiana | ETU4988 |nyangola-randria |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/herimiantsa/cantine-s3-Herimiantsa-Nyangola.git
 
 ---
 
@@ -88,7 +88,7 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
+1. Parce que chaque $_POST du formulaire de reservation renvoie String et qu'il faut verifier en code
 2. 
 3. 
 
